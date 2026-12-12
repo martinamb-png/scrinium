@@ -5,7 +5,7 @@ Alla fine del corso questo diario diventa un documento utile a descrivere cosa h
 
 | Data | Lezione | Che cosa ho imparato/fatto/deciso | Criticità riscontrate/Ragioni e motivi |
 | --- | --- | --- | --- |
-| 02/11/2026 | 1 | abbiamo visto il programma del corso e ho iniziato a compilare il diario | non ho ben capito la sintassi di markdown |
+| 02/11/2026 | 1 | abbiamo visto il programma del corso, esplorato github e scrinium| non ho ben capito come funziona github|
 | 03/11/2026 | 2 | intro all'informatica umanistica. Devo fare un breve resoconto sui siti web descritti a lezione | mi è tutto chiaro |
 | 09/11/2026 | 3 | Modulo 1 - HTML. Ho fatto l'esercizio? Che decisioni ho preso? | mi è tutto chiaro? |
 | 10/11/2026 | 4 | Modulo 1 - CSS. Ho fatto l'esercizio? Che decisioni ho preso? | mi è tutto chiaro? |
