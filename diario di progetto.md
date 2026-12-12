@@ -6,7 +6,7 @@ Alla fine del corso questo diario diventa un documento utile a descrivere cosa h
 | Data | Lezione | Che cosa ho imparato/fatto/deciso | Criticità riscontrate/Ragioni e motivi |
 | --- | --- | --- | --- |
 | 02/11/2026 | 1 | abbiamo visto il programma del corso, esplorato github e scrinium| non ho ben capito come funziona github|
-| 03/11/2026 | 2 | intro all'informatica umanistica. Devo fare un breve resoconto sui siti web descritti a lezione | mi è tutto chiaro |
+| 03/11/2026 | 2 | la prof ci ha spiegato che cos'è l'informatica umanistica e mostrato sette siti web inerenti, in particolare abbiamo visto il catalogo generale dei beni culturali. Mi piacerebbe studiare il catalogo della fondazione Federico Zeri, inazanzitutto trovo affascinante la vastità della collezione (290000 opere). Il mio interesse per quel catalogo è legato anche alla mia passione per la fotografia, difatti ho segutito un corso di fotografia a Bologna con l'associazione Shado. La lezione mi è risultata chiara. |
 | 09/11/2026 | 3 | Modulo 1 - HTML. Ho fatto l'esercizio? Che decisioni ho preso? | mi è tutto chiaro? |
 | 10/11/2026 | 4 | Modulo 1 - CSS. Ho fatto l'esercizio? Che decisioni ho preso? | mi è tutto chiaro? |
 | 16/11/2026 | 5 | Modulo 1 - Github. Ho fatto l'esercizio? Che decisioni ho preso? | mi è tutto chiaro? |
